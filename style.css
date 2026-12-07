@@ -521,20 +521,17 @@ main {
 
 .photo {
   margin: 0;
+  min-width: 0;
 }
 
 .photo img {
   display: block;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: auto;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
   border-radius: var(--radius-lg);
   background: var(--blue-50);
-}
-
-/* Tangkapan layar analisis lebih lebar dari 4:3, jadi rasio aslinya dipakai. */
-.photo img.photo-wide {
-  aspect-ratio: 1080 / 490;
 }
 
 .photo figcaption {
@@ -784,6 +781,24 @@ button:disabled {
 
   .form-card {
     padding: 24px 18px 22px;
+  }
+
+  .gallery {
+    gap: 12px;
+  }
+
+  .photo figcaption {
+    margin-top: 8px;
+    font-size: 0.84rem;
+  }
+}
+
+/* ---------- Tablet kecil: galeri dua kolom ---------- */
+
+@media (min-width: 560px) {
+  .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
   }
 }
 

@@ -76,8 +76,8 @@ Langkah menyambungkan Sheet dari nol, cara menguji, dan daftar error:
 4. **`#alur`** — tiga langkah bernomor: isi formulir → dapat balasan →
    datang ke latihan.
 5. **`#galeri`** — tiga foto dokumentasi dengan caption: latihan rutin, analisis
-   taktik, dan pertandingan. Foto latihan/pertandingan dipotong 4:3, sedangkan
-   tangkapan layar analisis memakai rasio aslinya (lebih lebar).
+   taktik, dan pertandingan. Ketiganya dipotong 16:9 (landscape); galeri satu
+   kolom di HP, dua kolom mulai 560 px, dan tiga kolom mulai 720 px.
 6. **`#daftar`** — satu kartu formulir di tengah, maksimal 640 px.
 7. **`footer`** — kontak panitia dan catatan kecil.
 
