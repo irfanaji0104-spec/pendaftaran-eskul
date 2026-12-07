@@ -58,6 +58,7 @@ Langkah menyambungkan Sheet dari nol, cara menguji, dan daftar error:
 | `apps-script.gs` | Skrip di Google Apps Script: validasi ulang, cek nomor ganda, tulis baris |
 | `PANDUAN-PENYIMPANAN.md` | Panduan menyambungkan Sheet + tabel troubleshooting |
 | `SCRIPT-DEMO.md` | Naskah demo video + penanda menit + kerangka artikel studi kasus |
+| `NARASI-TTS.md` | Teks narasi siap tempel ke text-to-speech (ClipCamp) + catatan pelafalan |
 | `README.md` | File ini |
 
 ---
