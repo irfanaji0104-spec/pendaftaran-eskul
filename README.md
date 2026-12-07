@@ -259,9 +259,8 @@ tambah pengecekan nomor ganda dan kunci kiriman
 rapikan tampilan untuk layar HP
 ```
 
-Perubahan setelah commit `0cdc977` (galeri dan penyesuaian dokumen ini) belum
-masuk commit — kalau riwayat commit ikut dinilai, commit dulu sebelum
-merekam/menyerahkan.
+Perubahan galeri dan penyesuaian dokumen ini sudah masuk commit `1b33fa8`
+(2026-12-07).
 
 Isi tabel ini dengan commit yang benar-benar ada di repo:
 
