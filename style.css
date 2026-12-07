@@ -523,25 +523,6 @@ main {
   margin: 0;
 }
 
-.photo-slot {
-  display: grid;
-  place-content: center;
-  justify-items: center;
-  gap: 10px;
-  aspect-ratio: 4 / 3;
-  border: 1.5px dashed #c2d2e6;
-  border-radius: var(--radius-lg);
-  background: linear-gradient(180deg, var(--blue-50) 0%, var(--white) 100%);
-  color: var(--muted-soft);
-  font-size: 0.86rem;
-  font-weight: 500;
-}
-
-.photo-slot svg {
-  width: 30px;
-  height: 30px;
-}
-
 .photo img {
   display: block;
   width: 100%;
@@ -549,6 +530,11 @@ main {
   object-fit: cover;
   border-radius: var(--radius-lg);
   background: var(--blue-50);
+}
+
+/* Tangkapan layar analisis lebih lebar dari 4:3, jadi rasio aslinya dipakai. */
+.photo img.photo-wide {
+  aspect-ratio: 1080 / 490;
 }
 
 .photo figcaption {

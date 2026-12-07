@@ -75,8 +75,9 @@ Langkah menyambungkan Sheet dari nol, cara menguji, dan daftar error:
 3. **`#info`** — dua kartu: *Jadwal latihan* dan *Syarat*.
 4. **`#alur`** — tiga langkah bernomor: isi formulir → dapat balasan →
    datang ke latihan.
-5. **`#galeri`** — tiga slot foto dokumentasi (4:3) dengan caption; saat ini
-   masih berupa bingkai bertanda "Foto menyusul".
+5. **`#galeri`** — tiga foto dokumentasi dengan caption: latihan rutin, analisis
+   taktik, dan pertandingan. Foto latihan/pertandingan dipotong 4:3, sedangkan
+   tangkapan layar analisis memakai rasio aslinya (lebih lebar).
 6. **`#daftar`** — satu kartu formulir di tengah, maksimal 640 px.
 7. **`footer`** — kontak panitia dan catatan kecil.
 
@@ -281,8 +282,9 @@ acara.
    tertulis (Rabu 15.30–17.00, Sabtu 08.00–10.00).
 3. **Nama sekolah/ekskul** di judul, hero, dan footer kalau dipakai untuk
    ekskul lain.
-4. **Foto dokumentasi di `#galeri`.** Tiga slot masih bertanda "Foto menyusul".
-   Ganti tiap `.photo-slot` dengan `<img src="foto/nama-file.jpg" alt="...">`
-   (contohnya ada di komentar HTML tepat di atas galeri). Simpan foto di folder
-   `foto/`, pakai nama file tanpa spasi.
+4. **Foto dokumentasi di `#galeri`.** Berkasnya ada di `foto/`:
+   `latihan-rutin.webp`, `analisis-taktik.webp`, dan `pertandingan.webp`.
+   Untuk menggantinya, timpa berkas dengan nama yang sama atau ubah `src` pada
+   `<img>` di `index.html`, lalu perbarui `alt`, `width`, dan `height`-nya.
+   Pakai nama file tanpa spasi.
 5. Cari tanda `[` di `index.html` untuk menemukan placeholder yang tersisa.
