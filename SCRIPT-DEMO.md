@@ -67,7 +67,8 @@ Boleh juga membuka tangkapan layar chat lama (disamarkan) sebagai pembanding.
 
 > "Halamannya satu file HTML, satu CSS, satu JavaScript. Urutannya: header
 > berisi navigasi dan ajakan daftar, lalu bagian info berisi jadwal dan
-> syarat, bagian alur tiga langkah, lalu formulir, dan footer kontak panitia.
+> syarat, bagian alur tiga langkah, galeri dokumentasi, lalu formulir, dan
+> footer kontak panitia.
 >
 > Semuanya pakai elemen semantik: header, main, section, form. Tiap isian
 > punya label yang benar-benar terhubung ke input-nya, dan pesan error punya
@@ -78,7 +79,7 @@ Boleh juga membuka tangkapan layar chat lama (disamarkan) sebagai pembanding.
 > langkah alur jadi tiga kolom, dan formulir dibatasi 640 px supaya barisnya
 > tetap nyaman dibaca."
 
-**Aksi:** sorot `header.hero`, `#info`, `#alur`, `#daftar` di `index.html`;
+**Aksi:** sorot `header.hero`, `#info`, `#alur`, `#galeri`, `#daftar` di `index.html`;
 lalu di `style.css` sorot blok `:root` (token warna) dan dua media query
 `@media (max-width: 560px)` dan `@media (min-width: 720px)`.
 

@@ -69,14 +69,16 @@ Langkah menyambungkan Sheet dari nol, cara menguji, dan daftar error:
 1. **`.skip-link`** — tautan "Langsung ke formulir" untuk pengguna keyboard,
    tersembunyi sampai difokus.
 2. **`header.hero` (`#atas`)** — latar biru navy dengan dua *radial gradient*
-   dan pola garis halus, berisi navigasi (`Info`, `Alur daftar`, `Daftar`),
+   dan pola garis halus, berisi navigasi (`Info`, `Galeri`, `Alur daftar`, `Daftar`),
    judul, satu paragraf pengantar, dua tombol, dan tiga fakta singkat
    (2× latihan, gratis, terbuka untuk semua kelas).
 3. **`#info`** — dua kartu: *Jadwal latihan* dan *Syarat*.
 4. **`#alur`** — tiga langkah bernomor: isi formulir → dapat balasan →
    datang ke latihan.
-5. **`#daftar`** — satu kartu formulir di tengah, maksimal 640 px.
-6. **`footer`** — kontak panitia dan catatan kecil.
+5. **`#galeri`** — tiga slot foto dokumentasi (4:3) dengan caption; saat ini
+   masih berupa bingkai bertanda "Foto menyusul".
+6. **`#daftar`** — satu kartu formulir di tengah, maksimal 640 px.
+7. **`footer`** — kontak panitia dan catatan kecil.
 
 ### Markup
 
@@ -239,10 +241,11 @@ ditampilkan berkali-kali.
 
 ## 9. Riwayat commit
 
-Repo lokal saat ini berisi satu commit awal:
+Repo lokal saat ini berisi dua commit:
 
 ```
 2fb7cda  Halaman pendaftaran ekskul futsal   (2026-12-04)
+0cdc977  Dokumentasikan halaman pendaftaran sesuai kode dan tambah naskah demo   (2026-12-07)
 ```
 
 Untuk keperluan bukti, sebaiknya pecah pekerjaan berikutnya menjadi commit
@@ -256,8 +259,9 @@ tambah pengecekan nomor ganda dan kunci kiriman
 rapikan tampilan untuk layar HP
 ```
 
-Perubahan dokumen ini (`README.md` dan `SCRIPT-DEMO.md`) belum masuk commit —
-kalau riwayat commit ikut dinilai, commit dulu sebelum merekam/menyerahkan.
+Perubahan setelah commit `0cdc977` (galeri dan penyesuaian dokumen ini) belum
+masuk commit — kalau riwayat commit ikut dinilai, commit dulu sebelum
+merekam/menyerahkan.
 
 Isi tabel ini dengan commit yang benar-benar ada di repo:
 
@@ -278,4 +282,8 @@ acara.
    tertulis (Rabu 15.30–17.00, Sabtu 08.00–10.00).
 3. **Nama sekolah/ekskul** di judul, hero, dan footer kalau dipakai untuk
    ekskul lain.
-4. Cari tanda `[` di `index.html` untuk menemukan placeholder yang tersisa.
+4. **Foto dokumentasi di `#galeri`.** Tiga slot masih bertanda "Foto menyusul".
+   Ganti tiap `.photo-slot` dengan `<img src="foto/nama-file.jpg" alt="...">`
+   (contohnya ada di komentar HTML tepat di atas galeri). Simpan foto di folder
+   `foto/`, pakai nama file tanpa spasi.
+5. Cari tanda `[` di `index.html` untuk menemukan placeholder yang tersisa.
