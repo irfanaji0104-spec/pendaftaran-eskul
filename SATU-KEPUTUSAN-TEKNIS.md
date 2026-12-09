@@ -1,9 +1,61 @@
-# Satu Keputusan Teknis — C3 dan C4
+# Satu Keputusan Teknis — C1, C3, dan C4
 
-Dua paragraf di bawah siap ditempel ke bagian **"Satu keputusan teknis"** pada
+Tiga paragraf di bawah siap ditempel ke bagian **"Satu keputusan teknis"** pada
 dokumen penilaian. Masing-masing 4 kalimat: apa yang dipilih, mengapa, dan
 bagaimana dicek. Baris bukti di bawahnya jangan ikut ditempel ke paragraf,
-taruh sebagai catatan di tabel bukti.
+taruh di tabel bukti atau di kolom "berkas / baris / bagian".
+
+## Peta lokasi bukti
+
+| Kemampuan | Berkas | Baris | Bagian | Video |
+|---|---|---|---|---|
+| C1 Struktur semantik | `index.html` | 12–215 | header, nav, main, section, article, ol, footer | 0:40–1:30 |
+| C3 Tata letak responsif | `style.css` | 522–545, 746–871 | galeri, `@media`, formulir 640 px | 2:20–2:50 |
+| C4 Formulir dan validasi | `index.html`, `script.js` | 168–207, 38–58 | form, label, `type="tel"`, aturan validasi | 1:30–2:20 |
+
+---
+
+## C1 — Struktur halaman dengan markup semantik
+
+> **Struktur:** saya memakai `<header>` untuk kepala halaman, `<nav>` untuk
+> menu utama, `<main>` untuk seluruh isi, `<section aria-labelledby>` untuk
+> tiap bagian, `<article>` untuk dua kartu info, `<ol>` untuk tiga langkah
+> berurutan, dan `<footer>` untuk kontak panitia. Elemen itu saya pilih
+> daripada `<div>` karena `<nav>`, `<main>`, dan `<footer>` memberi nama
+> bagian yang dikenali pembaca layar, sehingga pengguna bisa melompat
+> langsung ke menu atau ke isi utama, sedangkan `<div>` tidak menjelaskan apa
+> pun. Hierarki judulnya satu `<h1>` di hero, `<h2>` untuk tiap bagian, dan
+> `<h3>` hanya untuk isi bagian seperti kartu dan langkah, jadi tidak ada
+> tingkat yang terlewat. Cara memeriksanya: buka panel Accessibility di
+> DevTools lalu tekan Tab; landmark header, navigation, main, dan footer
+> muncul berurutan, dan fokus berpindah dari tautan lompat ke navigasi, isi,
+> formulir, lalu footer.
+
+**Lokasi bukti C1**
+
+- `index.html` baris **12** — tautan lompat ke formulir (dilewati kalau tidak
+  perlu, tapi menunjukkan urutan baca).
+- `index.html` baris **14–55** — `<header>`, di dalamnya `<nav aria-label="Navigasi utama">`
+  (16–33), `<ul class="nav-links">` (27), dan `<h1>` (37).
+- `index.html` baris **57–210** — `<main>` berisi empat `<section>`: `#info`
+  (58), `#alur` (105), `#galeri` (130), `#daftar` (161).
+- `index.html` baris **66** dan **87** — dua `<article class="card">` untuk
+  jadwal dan syarat; baris **111** `<ol class="steps">` karena langkahnya
+  berurutan.
+- `index.html` baris **138–158** — `<figure>` dengan `<figcaption>` untuk
+  galeri; baris **168–207** `<form>`; baris **212–215** `<footer>`.
+- Hierarki judul: `<h1>` baris 37; `<h2>` baris 61, 108, 133, 164; `<h3>`
+  baris 73, 94, 114, 119, 124. Tidak ada `<h3>` yang muncul sebelum `<h2>`.
+- Video **0:40–1:30** — struktur `index.html` disorot berurutan dari
+  `header.hero` sampai `footer`.
+
+**Cara mengisi kolom "berkas / baris / bagian"**
+
+| Kolom | Isi |
+|---|---|
+| Berkas | `index.html` |
+| Baris | 14–55 (header + nav), 57–210 (main), 212–215 (footer) |
+| Bagian | 3.4.2 Struktur halaman (sesuaikan nomor bagian laporanmu) |
 
 ---
 

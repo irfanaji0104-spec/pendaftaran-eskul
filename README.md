@@ -59,7 +59,7 @@ Langkah menyambungkan Sheet dari nol, cara menguji, dan daftar error:
 | `PANDUAN-PENYIMPANAN.md` | Panduan menyambungkan Sheet + tabel troubleshooting |
 | `SCRIPT-DEMO.md` | Naskah demo video + penanda menit + kerangka artikel studi kasus |
 | `NARASI-TTS.md` | Teks narasi siap tempel ke text-to-speech (ClipCamp) + catatan pelafalan |
-| `SATU-KEPUTUSAN-TEKNIS.md` | Paragraf "Satu keputusan teknis" untuk C3 dan C4 + baris bukti |
+| `SATU-KEPUTUSAN-TEKNIS.md` | Paragraf "Satu keputusan teknis" untuk C1, C3, C4 + peta lokasi bukti |
 | `README.md` | File ini |
 
 ---
